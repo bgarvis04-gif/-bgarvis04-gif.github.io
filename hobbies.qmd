@@ -1,0 +1,22 @@
+---
+title: "Hobbies"
+format: html
+---
+
+## My Hobbies
+
+### 1. Reading
+
+I enjoy reading. One of my favorite books is Dune.
+
+### 2. Working Out
+
+I enjoy working out to feel better and challenge myself. I like going to the gym and clear my head.
+
+### 3. Music
+
+I enjoy music a lot. I like to listen to music and make music. I can play the piano and I'm learning guitar.
+
+![The DUNE Books](hobbie.JPG)
+
+

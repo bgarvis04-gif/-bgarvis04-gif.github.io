@@ -1,0 +1,36 @@
+---
+title: "bella garvis"
+image: "profile.jpg"
+about:
+  template: jolla
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:isabella.garvis@ucdenver.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/
+---
+
+Hi! My name is Isabella Garvis. Welcome to my website!
+
+I am a student at CU Denver in Statistics.
+
+:::{#ppc}     
+## Skills
+- Data Analysis
+- R Programming
+- Data Visualization
+:::
+
+:::{#ppc}     
+## Education
+- University of Colorado Denver
+- Major: Statistics
+- GPA : 3.6
+:::
+
+
+
+
